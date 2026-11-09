@@ -33,9 +33,13 @@ ingress:
   - hostname: cogworks.heraberg.com
     service: http://127.0.0.1:8080
 
-  # standalone service — straight to SearXNG, not via the glue server
+  # standalone services — straight to their ports, not via the glue server
   - hostname: search.heraberg.com
     service: http://127.0.0.1:8004
+  - hostname: share.heraberg.com
+    service: http://127.0.0.1:8005
+  - hostname: pad.heraberg.com
+    service: http://127.0.0.1:8006
 
   # required catch-all
   - service: http_status:404
