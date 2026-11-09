@@ -40,6 +40,10 @@ ingress:
     service: http://127.0.0.1:8005
   - hostname: pad.heraberg.com
     service: http://127.0.0.1:8006
+  - hostname: view.heraberg.com
+    service: http://127.0.0.1:8007
+  - hostname: world.heraberg.com
+    service: http://127.0.0.1:8008
 
   # required catch-all
   - service: http_status:404
