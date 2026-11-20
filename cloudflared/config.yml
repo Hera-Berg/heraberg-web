@@ -44,6 +44,8 @@ ingress:
     service: http://127.0.0.1:8007
   - hostname: world.heraberg.com
     service: http://127.0.0.1:8008
+  - hostname: risk.heraberg.com
+    service: http://127.0.0.1:8009
 
   # required catch-all
   - service: http_status:404
